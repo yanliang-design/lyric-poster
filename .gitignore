@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+.vscode/
+.pytest_cache/
+outputs/*
+!outputs/sun_001.png
+!outputs/sun_001.json
+!outputs/rain_001.png
+!outputs/rain_001.json
+!outputs/snow_001.png
+!outputs/snow_001.json
