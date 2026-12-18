@@ -1,0 +1,27 @@
+{
+  "lyric": "Rain falls softly over the quiet city.",
+  "word_count": 7,
+  "design": {
+    "theme": "rain",
+    "shape": "ripple",
+    "background": [
+      232,
+      240,
+      243
+    ],
+    "foreground": [
+      87,
+      155,
+      197
+    ],
+    "keyword_count": 1
+  },
+  "text_lines": [
+    "Rain falls softly",
+    "over the quiet city."
+  ],
+  "canvas_size": [
+    800,
+    1000
+  ]
+}

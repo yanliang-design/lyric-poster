@@ -1,0 +1,26 @@
+{
+  "lyric": "Sun above the quiet water.",
+  "word_count": 5,
+  "design": {
+    "theme": "sun",
+    "shape": "sun_disc",
+    "background": [
+      250,
+      240,
+      225
+    ],
+    "foreground": [
+      239,
+      156,
+      112
+    ],
+    "keyword_count": 1
+  },
+  "text_lines": [
+    "Sun above the quiet water."
+  ],
+  "canvas_size": [
+    800,
+    1000
+  ]
+}

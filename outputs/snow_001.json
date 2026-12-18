@@ -1,0 +1,26 @@
+{
+  "lyric": "Snowflakes fall softly.",
+  "word_count": 3,
+  "design": {
+    "theme": "snow",
+    "shape": "snow_field",
+    "background": [
+      246,
+      241,
+      233
+    ],
+    "foreground": [
+      154,
+      188,
+      206
+    ],
+    "keyword_count": 1
+  },
+  "text_lines": [
+    "Snowflakes fall softly."
+  ],
+  "canvas_size": [
+    800,
+    1000
+  ]
+}
